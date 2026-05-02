@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Folio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Navigation Section to navigate throughout the page -->
+    <nav class="navbar navbar-expand-lg  shadow-sm">
+        <div class="container border border-1 rounded-5">
+            <a class="navbar-brand"><h1>EasyFolio</h1></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle Navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#resume">Resume</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Services</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Dropdown1</a></li>
+                            <li><a class="dropdown-item" href="#">Dropdown2</a></li>
+                            <li><a class="dropdown-item" href="#">Dropdown3</a></li>
+                            <li><a class="dropdown-item" href="#">Dropdown4</a></li>
+                            <li><a class="dropdown-item" href="#">Deep Dropdown</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"> View more</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#contact">Contact</a>
+                    </li>
+                    <!-- <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form> -->
+                </ul>
+                <div class="icons d-flex">
+                    <a href="#"><i class="fa-brands fa-x-twitter "></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook "></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram "></i></a>
+                    <a href="#"><i class="fa-brands fa-square-linkedin "></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Main Body Section -->
+    <section id="home" class="hero">
+        <div class="container-fluid">
+            <div class="row d-flex justify-content-center align-items-center">
+                <!-- Left content -->
+                <div class="col-lg-6 col-md-12">
+                    <h1 class="craft"><b>Crafting digital<br>Experiences with Passion</b></h1>
+                    <p>Transforming ideas into elegant solutions through creative design and<br>innovative development</p>
+                <!-- Button -->
+                    <div class="btn mt-3">
+                        <button class=" btn view me-3">View My Work</button>
+                        <button class="btn connect">Let's Connect</button>
+                    </div>
+                    <!-- Stats -->
+                    <div class="row mt-4 d-flex">
+                        <div class="col-md-4">
+                            <h3 class="exp">5+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h3 class="exp">100+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="col-md-4">
+                            <h3 class="exp">50+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class=" image-conatiner col-md-4 text-center">
+                    <div class="shape-1"></div>
+                    <div class="shape-2"></div>
+                    <img src="/images/profile-1.webp" style="max-width: 600px;" class="img-fluid" alt="image">
+                </div>
+            </div>
+        </div>  
+    </section>
+    <!-- About Section -->
+    <section  id="about" class="hero py-5 bg-light">
+        <div class="container mt-5">
+            <div class="text-center mb-4">
+                <h2 class="abot fw-bold">About</h2>
+                <p class="txt">
+                    Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae<br>consequatur vel illum qui dolorem
+                </p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <img src="/images/profile-square-2.webp" class="img-fluid rounded-3 shadow" alt="Profile Pic"> 
+                </div>
+                <div class="col-lg-7">
+                    <h6 class="orange fw-bold mb-2">About Me</h6>
+                    <h3 class="web fw-bold mb-3">UI/UX Designer & Web Developer</h3>
+                    <p class="mb-4">Nemo enim ipsam voluptas sit aspernatur aut odit aut fugit,<br>sed quia consequuntur magni dolores eos qui ratione voluotatem sequi<br>nesciunt.</p>
+                    <p class="pag">Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet</p>
+                    <div class="p-3 shadow rounded bg-white mt-3 about-box">
+                        <div class="row">
+                            <div class="col-sm-6 mb-2">
+                                <strong>Name:</strong>Eliot Johnson
+                            </div>
+                            <div class="col-sm-6 mb-2">
+                                <strong>Phone:</strong>(+1)23 456 7890
+                            </div>
+                            <div class="col-sm-6 mb-2">
+                                <strong>Email:</strong>email@example.com
+                            </div>
+                            <div class="col-sm-6 mb-2">
+                                <strong>Occupation:</strong>Lorem Engineer
+                            </div>
+                            <div class="col-lg-6 mb-2">
+                                <strong>Nationality:</strong>Ipsum
+                            </div>
+                        </div>
+                    </div>
+                    <div class="signature">
+                        <img src="/images/signature-1.webp" style="width: 150px;">
+                        <h5><strong>Eliot Johnson</strong></h5>
+                        <p class="text-muted">Adipiscing Elit, Lorem Ipsum</p>
+                    </div>
+                    
+                </div>
+            </div>
+    </section>
+    <!-- Progress Reports -->
+    <div class="hero  bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <div class="card  border-0 p-3">
+                        <div class="card body">
+                            <h5 class="card-title"><b>HTML</b></h5>
+                            <p class="card-text"> Sed ut perspiciatis unde omnis iste natus error sit voluptatem</p>
+                            <small><b>90%</b></small>
+                            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="90%" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-warning" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <div class="card shadow-sm border-0 p-3">
+                        <div class="card body">
+                            <h5 class="card-title"><b>CSS</b></h5>
+                            <p class="card-text"> Nemo enim ipsam voluptatem quia voluptas sit aspernatur.</p>
+                            <small><b>90%</b></small>
+                            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="90%" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-warning" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-2">
+                    <div class="card shadow-sm border-0 p-3">
+                        <div class="card body">
+                            <h5 class="card-title"><b>JavaScript</b></h5>
+                            <p class="card-text"> Neque porro quisquam est qui dolorem ipsum quia dolor.</p>
+                            <small><b>80%</b></small>
+                            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="80%" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-warning" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-2">
+                    <div class="card shadow-sm border-0 p-3">
+                        <div class="card body">
+                            <h5 class="card-title"><b>Photoshop</b></h5>
+                            <p class="card-text"> Quis autem vel eum iure reprehenderit qui in ea voluptate.</p>
+                            <small><b>55%</b></small>
+                            <div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="55%" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar bg-warning" style="width: 55%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Resume -->
+    <section id="resume" class="resume bg-light">
+        <div class="container">
+            <div class="section-tittle">
+                <h2 class="res text-center">Resume</h2>
+                <p class="eum text-center">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum qui dolorem</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h3 class="resume-tittle">Work Experience</h3>
+                    <p>Maecenas tempus tellus eget condimentum rhoncus sem quam semper libero sit amet adipiscing sem neque sed ipsum.</p>
+                    <div class="resume-item">
+                        <p><b>Etiam Industries</b></p>
+                        <h5 class="text-warning">Jun, 2023- Current</h5>
+                        <h4>Project Lead</h4>
+                        <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
+                    </div>
+                    <div class="resume-item">
+                        <p><b>Nullam Corp</b></p>
+                        <h5 class="text-warning">2019-2023</h5>
+                        <h4>Senior Graphic Design Specialist</h4>
+                        <p>Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus maecenas tempus.</p>
+                        <ul>
+                            <li>Lead in the design, development, and implementation of the graphic, layout, and production communication materials</li>
+                            <li>Delegate tasks to the 7 members of the design team and provide counsel on all aspects of the project.</li>
+                            <li>Supervise the assessment of all graphic materials in order to ensure quality and accuracy of the design</li>
+                            <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
+                        </ul>
+                    </div>
+                    <div class="resume-item">
+                        <p><b>Stepping Stone Ltd.</b></p>
+                        <h5 class="text-warning">2015-2019</h5>
+                        <h4>Graphic Design Specialist</h4>
+                        <p>Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus maecenas tempus.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="resume-tittle">My Education</h3>
+                    <p>Maecenas tempus tellus eget condimentum rhoncus sem quam semper libero sit amet adipiscing.</p>
+                    <div class="resume-item">
+                        <p><b>Vestibulum University</b></p>
+                        <h5 class="text-warning">2017-2019</h5>
+                        <h4>Diploma in consequat</h4>
+                        <p>Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus maecenas tempus.</p>
+                    </div>
+                    <div class="resume-item">
+                        <p><b>Nullam Corp</b></p>
+                        <h5 class="text-warning">2019-2023</h5>
+                        <h4>Master of Fine Arts & Graphic Design</h4>
+                        <p>Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus maecenas tempus.</p>
+                    </div>
+                    <div class="resume-item">
+                        <p><b>Vestibulum University</b></p>
+                        <h5 class="text-warning">2015-2019</h5>
+                        <h4>Bachelor of Fine Arts & Graphic Design</h4>
+                        <p>Curabitur ullamcorper ultricies nisi nam eget dui etiam rhoncus maecenas tempus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container section-tittle">
+            <h2 class="port text-center">Portfolio</h2>
+            <p class="text-center">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum qui dolorem</p>
+            <div class="filter-btns text-center">
+                <button class="btn btn-sm btn-warning text-white">All Work</button>
+                <button class="btn btn-sm btn-outline-secondary">Web Design</button>
+                <button class="btn btn-sm btn-outline-secondary">Graphics</button>
+                <button class="btn btn-sm btn-outline-secondary">Motion</button>
+                <button class="btn btn-sm btn-outline-secondary">Branding</button>
+            </div>
+        </div>
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-1.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">Web Design</h6>
+                            <h5 class="card-title">Modern Dashboard Interface</h5>
+                            <p class="card-text">Minimal features and pleasant experience for better usability</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-10.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">Graphics</h6>
+                            <h5 class="card-title">Creative Brand Identity</h5>
+                            <p class="card-text">Vestibulum id ligula porta felis euismod semper at vulputate</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-7.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">Motion</h6>
+                            <h5 class="card-title">Product Animation Reel</h5>
+                            <p class="card-text">Donec ullamcorper nulla non metus auctor fringilla dapibus</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-4.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">Branding</h6>
+                            <h5 class="card-title">Luxury Brand Package</h5>
+                            <p class="card-text">Aenean lacinia bibendum nulla sed consecteur elit</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-2.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">E-commerce</h6>
+                            <h5 class="card-title">E-commerce Platform</h5>
+                            <p class="card-text"> Nullam id dolor id nibh ultricies vehicula ut id elit</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <img src="/images/portfolio-11.webp" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h6 class="text-warning">Interior</h6>
+                            <h5 class="card-title">Digital Art Collection</h5>
+                            <p class="card-text"> Cras mattis consectetur purus sit amet fermentum</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col text-center">
+                    <h2 class="test text-center">Testimonials</h2>
+                    <p class="subtitle text-center">Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae<br>consequatur vel illum qui dolorem</p>
+                </div>
+            </div>
+            <div id="testimonialCarousel" class="carosel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="test-tittle">Labore nostrum eos impedit</h5>
+                                <p class="test-text">
+                                    Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore illum veniam.
+                                    <br><br> Itaque ut explicabo vero occaecati est quam rerum sed. Numquam tempora aut aut quaerat quia illum. Nobis quia autem odit ipsam numquam. Doloribus sit sint corporis eius totam fuga. Hic nostrum suscipit corrupti nam expedita
+                                    adipisci aut optio.
+                                </p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="/images/person-m-9.webp" class="rounded-circle me-3" style="width: 90px; height: 90px;" alt="Client">
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">Matt Brandon</h6>
+                                    <small class="text-muted">Freelance</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="/images/person-m-9.webp" style="width: 400px;" class="rounded img-fluid" alt="Client image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="test-tittle">Impedit dolor facilis nulla</h5>
+                                <p class="test-text">
+                                    Enim nisi quem export duis labore cillum quae magna enim sint quorum veniam duis duis minim tempora
+                                    labore quem eram duis noster aute amet eram fore quis sint minim.
+                                    <br><br>
+                                    Omnis aspernatur accusantium qui delectus praesentium repllendus. Facilis sint aspernatur voluptas
+                                    commodi qui qui pariatur. Corrupti delenti itaque quaerat ipsum deleniti culpa tempora tempore.E Consequaturt
+                                    exercitationem hic aspernatur nobis est voluptatibus architecto laborum.
+                                </p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="/images/person-f-10.webp" class="rounded-circle me-3" style="width: 90px; height: 90px;" alt="Client">
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">Jena Karlis</h6>
+                                    <small class="text-muted">Store Owner</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="/images/person-f-10.webp" style="width: 400px;" class="rounded img-fluid" alt="Client image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="test-tittle">Nemo enim ipsam voluptatem</h5>
+                                <p class="test-text">
+                                    Enim nisi quem export duis labore cillum quae magna enim sint quorum veniam duis duis minim tempora
+                                    labore quem eram duis noster aute amet eram fore quis sint minim.
+                                    <br><br>
+                                    Omnis aspernatur accusantium qui delectus praesentium repllendus. Facilis sint aspernatur voluptas
+                                    commodi qui qui pariatur. Corrupti delenti itaque quaerat ipsum deleniti culpa tempora tempore.E Consequaturt
+                                    exercitationem hic aspernatur nobis est voluptatibus architecto laborum.
+                                </p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="/images/person-f-8.webp" class="rounded-circle me-3" style="width: 90px; height: 90px;" alt="Client">
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">Sara Wilsson</h6>
+                                    <small class="text-muted">Designer</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="/images/person-f-8.webp" style="width: 400px;" class="rounded img-fluid" alt="Client image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h5 class="test-tittle">Sed ut perspiciatis unde omnis</h5>
+                                <p class="test-text">
+                                    Enim nisi quem export duis labore cillum quae magna enim sint quorum veniam duis duis minim tempora
+                                    labore quem eram duis noster aute amet eram fore quis sint minim.
+                                    <br><br>
+                                    Omnis aspernatur accusantium qui delectus praesentium repllendus. Facilis sint aspernatur voluptas
+                                    commodi qui qui pariatur. Corrupti delenti itaque quaerat ipsum deleniti culpa tempora tempore.E Consequaturt
+                                    exercitationem hic aspernatur nobis est voluptatibus architecto laborum.
+                                </p>
+                                <div class="d-flex align-items-center mt-4">
+                                    <img src="/images/person-m-7.webp" class="rounded-circle me-3" style="width: 90px; height: 90px;" alt="Client">
+                                </div>
+                                <div>
+                                    <h6 class="mb-0">Saul Goodman</h6>
+                                    <small class="text-muted">Client</small>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <img src="/images/person-m-7.webp" style="width: 400px;" class="rounded img-fluid" alt="Client image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Question and Answers -->
+    <section class="faq py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10">
+                    <h3 class="asked text-center mb-4">Frequently Asked Questions</h3>
+                    <p class="line text-center mb-5">
+                        Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur vel illum qui dolorem
+                    </p>
+                    <div class="accord" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    <b>How can I contact you for work?</b>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    You can reach me via e-mail or through the contact form on this website. I usually respond within 24 hours.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingtwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" >
+                                    <b>What services do you offer?</b>
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    I provide services including web designs,>development , UI/UX, and responsive website building using modern<br>tools.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h5 class="accordion-header" id="headingthree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    <b>Do you work with international Clients?</b>
+                                </button>
+                            </h5>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, I collaborate with clients worldwide using zoom, Google Meet, and other online communication tools.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h5 class="accordion-header" id="headingfour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    <b>How long does it take to complete a project?</b>
+                                </button>
+                            </h5>
+                            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    It depends on the project size and requirements. Small projects may take a week, while larger ones can take<br>several weeks.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h5 class="accordion-header" id="headingfive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                    <b>What technologies do you use?</b>
+                                </button>
+                            </h5>
+                            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    I use HTML, CSS, Bootstrap, JavaScript, React, and other modern tools to build fast and user-friendly websites.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h5 class="accordion-header" id="headingsix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                    <b>Do you provide after-project supports?</b>
+                                </button>
+                            </h5>
+                            <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    Yes, I provide maintenance and support after project delivery to ensure smooth performance of the website.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact me -->
+    <section id="contact" class="contact py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <!-- Left side -->
+                <div class="col-md-6">
+                    <h5>Contact</h5>
+                    <h2 class="nemo">Nemo enim ipsam voluptatem quia voluptas aspernatur</h2>
+                    <p><i>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</i></p>
+                    <div class="contact-info mt-4">
+                        <p><i class="fa-solid fa-envelope"></i><b>-</b> info@example.com</p>
+                        <p><i class="fa-solid fa-phone"></i><b>-</b> +1 5589 55488 558</p>
+                        <p><i class="fa-solid fa-location-arrow"><b>-</b></i> A108 Adam Street, New York, NY 535022</p>
+                    </div>
+                </div>
+                <!-- Right side -->
+                <div class="col-md-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="mb-3">
+                        <input type="email" class="form-control" placeholder="Your Email">
+                        </div>
+                        <div class="mb-3">
+                        <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="mb-3">
+                        <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit w-100">Submit Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Footer Section  -->
+    <div class="hero text-center bg-white">
+        <footer class="text-center p-3">
+            <p><b> &copy</b> Copyright <b>EasyFolio</b> All Rights Reserved.</p>
+            <div class="icons d-flex justify-content-center gap-3 my-3">
+                <a href="#" class="border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 45px; height: 45px;">
+                <i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 45px; height: 45px;">
+                <i class="fa-brands fa-facebook "></i></a>
+                <a href="#" class="border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 45px; height: 45px;">
+                <i class="fa-brands fa-instagram "></i></a>
+                <a href="#" class="border rounded-circle d-flex align-items-center justify-content-center"
+                style="width: 45px; height: 45px;">
+                <i class="fa-brands fa-square-linkedin "></i></a>
+            </div>
+            <p>Designed by <span class="text-warning">S. Sharma</span></p>
+        </footer>

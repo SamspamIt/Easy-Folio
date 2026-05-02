@@ -1,0 +1,261 @@
+@import url(https://fonts.googleapis.com/css?family=Questrial:regular);
+@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+/* Nav Bar  */
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: white;
+}
+/* End */
+
+/* Logo Brand Name */
+.navbar-brand{
+    font-family: Questrial;
+}
+/* End */
+
+/* Nav Items */
+.navbar-nav .nav-link {
+    color: black;
+}
+.navbar-nav .nav-link:hover{
+    color: orangered;
+}
+.nav-item a{
+    color: black;
+    text-decoration: none;
+}
+.nav-item a:hover{
+    color: orangered;
+}
+/* social media icons */
+.fa-x-twitter{
+    color: grey;
+}
+.fa-facebook{
+    color: grey;
+}
+.fa-instagram{
+    color: grey;
+}
+.fa-square-linkedin{
+    color: grey;
+}
+.icons{
+    padding-right: 160px;
+}
+/* social media icons End */
+
+/* Main Body Section */
+.hero{
+    padding: 80px 0;
+}
+.craft{
+    font-family: Questrial, sans-serif;
+    font-size: xxx-large;
+    font-weight: 700px;
+    color: rgb(20, 20, 68);
+}
+.exp{
+    font-size: xx-large;
+    font: bolder;
+    font-family: Roboto;
+    color: rgb(8, 8, 84);
+    font-weight: bold;
+}
+.hero p{
+    color: rgb(80, 80, 80)
+}
+
+/* Buttons */
+.btn.view{
+    background-color: orangered;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 25px;
+}
+.btn.connect{
+    background-color: white;
+    color: orangered;
+    border-color: rgb(253, 117, 26);
+    border-radius: 25px;
+    padding: 10px 25px;
+    
+}
+.hero .hero-image .shape1{
+    width: 300px;
+    height: 300px;
+    background-color: #E6D1D8;
+    top: -20px;
+    right: -20px;
+    display: flex;
+    position: absolute;
+    z-index: 1;
+    animation: morphshape 15s linear infinite;
+}
+
+/* End */
+
+/* About Section */
+.abot{
+    color: rgb(148, 55, 21);
+}
+.txt{
+    color: grey;
+    font-family: Roboto;
+}
+.orange{
+    color: rgb(207, 60, 7);
+    font-family: Roboto;
+}
+.web{
+    color: rgb(6, 6, 51);
+    font-family: Questrial;
+}
+.pag{
+    color: black;
+    font-weight: bolder;
+}
+#about-box{
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0 ,0.8);
+    padding: 20px;
+    margin-top: 20px;
+}
+#about img{
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0 ,0.1);
+}
+#about.bg-white{
+    border-radius: 12px;
+}
+#about.strong{
+    color: #2d3436;
+}
+.signature{
+    margin-top: 25px;
+}
+/* End */
+/* Resume Section */
+.res{
+    color: rgb(148, 55, 21);
+}
+
+.resume{
+    padding: 80px 0;
+    font-family: Roboto;
+}
+.resume .resume-tittle{
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #261b6e;
+}
+
+.resume .resume-item{
+    padding: 0 0 20px 20px;
+    border-left: 2px solid #1f5297;
+    position: relative;
+}
+.resume .resume-item h4{
+    line-height: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    color: #1f5297;
+    margin-bottom: 10px;
+}
+.resume .resume-item h5{
+    font-size: 16px;
+    padding: 5px 15px;
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.resume .resume-item::before{
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border-radius: 50px;
+    background: white;
+    border: 2px solid #1f5297;
+}
+.resume .resume-item ul{
+    padding-left: 20px;
+}
+.resume .resume-item ul li{
+    padding-bottom: 10px;
+}
+/* End */
+/* Portfolio Section */
+.port{
+    color: rgb(148, 55, 21);
+}
+.card img{
+    height: 350px;
+}
+.btn{
+    border-radius: 50px;
+}
+/* End */
+
+/* Testimonial Section */
+.test{
+    color: rgb(148, 55, 21);
+}
+/* End */
+/* Q&A */
+.asked{
+    color: rgb(158, 55, 21);
+}
+.faq{
+    padding: 50px 50px;
+
+}
+.accordion-item{
+    border: none;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    border-bottom: 2px solid #9c9b9b;
+}
+.accordion-button{
+    font-weight: 500;
+    color: #000;
+    padding: 15px 20px;
+}
+.accordion-button:not(.collapsed){
+    background-color: #f8d7da;
+    color: #c00;
+}
+.accordion-body{
+    color: #555;
+    padding: 15px 20px;
+}
+/* Contact me */
+.contact{
+    padding: 50px 0;
+}
+.contact-info p{
+margin-bottom: 10px;
+}
+.contact-form{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0,0,0,0.1);
+}
+.btn-submit{
+    background-color: #e67e22;
+    color: white;
+    font-weight: bold;
+}
+.btn-submit:hover{
+    background-color: #d35400;
+}
